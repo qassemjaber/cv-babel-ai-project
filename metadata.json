@@ -1,0 +1,9 @@
+{
+  "name": "CV BABEL AI",
+  "version": "3.0.0",
+  "description": "منصة أعمال متكاملة بذكاء اصطناعي — إنشاء السير الذاتية، البحوث الأكاديمية، العروض التقديمية، الجداول الذكية، والوثائق الحكومية العراقية الرسمية.",
+  "author": "qassemjaber",
+  "license": "Apache-2.0",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
